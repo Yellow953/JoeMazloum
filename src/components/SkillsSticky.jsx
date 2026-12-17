@@ -121,6 +121,13 @@ function SkillsSticky() {
       image:
         "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/anthropic.svg",
     },
+    {
+      name: "Game Development (Unity & Blender)",
+      description:
+        "Making games in Unity and modelling the art for them in Blender: props, characters, units, and maps. Placed 3rd in a 30-hour game jam at USEK, building a playable game from scratch against the clock. Also worked on Yellow Front, a Command & Conquer: Generals-style real-time strategy game that runs in the browser, with a Blender-to-glTF pipeline for its units and buildings.",
+      image:
+        "https://raw.githubusercontent.com/github/explore/main/topics/unity/unity.png",
+    },
   ];
 
   const [activeIndex, setActiveIndex] = useState(0);

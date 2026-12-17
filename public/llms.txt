@@ -25,6 +25,7 @@ Full profile (long-form, all sections in full): https://yellow953.github.io/JoeM
 - **Shopify** — Theme customization, upselling strategies, e-commerce optimization.
 - **Server Deployments** — AWS (EC2, S3, Route53, VPS, Load Balancers, Auto Scaling), Google Cloud Platform, Oracle Cloud Infrastructure (OCI), Firebase, Linux, Nginx, Apache, Cloudflare, CI/CD pipelines, shared hosting (InMotion, Bluehost, Hostinger, GoDaddy).
 - **AI & Automation** — Claude (Anthropic), OpenAI (ChatGPT), and Google Gemini API integration for data analysis and chatbots, agentic coding with Claude Code and Google Antigravity, n8n automation pipelines, prompt engineering, tool use, LLM-powered features, AI chatbots in mobile/web apps.
+- **Game Development (Unity & Blender)** — Games in Unity; props, characters, units and maps modelled in Blender. 3rd place in a 30-hour game jam at USEK. Worked on Yellow Front, a browser-based C&C Generals-style RTS.
 - **Languages** — English (fluent), Arabic (native), German (professional), French (conversational).
 
 ## Projects
